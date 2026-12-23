@@ -1,0 +1,33 @@
+{
+ "n": 3906,
+ "name": "Savings Scenarios",
+ "function": "local scenario simulator for savings & goals with side-by-side comparison and charts",
+ "palette": "#38bdf8",
+ "layout": "split",
+ "port": 39060,
+ "defaults": [
+  2000.0,
+  600.0,
+  8.0,
+  2
+ ],
+ "result": [
+  17905.69,
+  16400.0,
+  1505.69,
+  24.0
+ ],
+ "inputs": [
+  "Starting amount",
+  "Monthly contribution",
+  "Assumed annual rate (%)",
+  "Years in the scenario"
+ ],
+ "outputs": [
+  "Final amount in the scenario",
+  "Total contributed by you",
+  "Growth from the assumed rate",
+  "Months simulated"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 100 V58 M52 100 V30 M80 100 V72 M104 100 V44\" stroke=\"#38bdf8\" stroke-width=\"13\" stroke-linecap=\"round\"/></svg>"
+}
