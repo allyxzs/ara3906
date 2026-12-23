@@ -1,0 +1,10 @@
+name: ara3906
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Savings Scenarios — local scenario simulator for savings & goals with side-by-side comparison and charts (ARA 3906, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3906:
+    main: src/main.cr
